@@ -1,0 +1,116 @@
+FFFFFFF                                                                  [100%]
+=================================== FAILURES ===================================
+__________________________________ test_line ___________________________________
+
+>   def test_line(): assert line_total(10, 3) == 30
+                            ^^^^^^^^^^^^^^^^^
+
+test_main.py:4: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+price = 10, qty = 3
+
+    def line_total(price: float, qty: int) -> float:
+>       raise NotImplementedError
+E       NotImplementedError
+
+main.py:2: NotImplementedError
+________________________________ test_zero_qty _________________________________
+
+>   def test_zero_qty(): assert line_total(10, 0) == 0
+                                ^^^^^^^^^^^^^^^^^
+
+test_main.py:5: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+price = 10, qty = 0
+
+    def line_total(price: float, qty: int) -> float:
+>       raise NotImplementedError
+E       NotImplementedError
+
+main.py:2: NotImplementedError
+__________________________________ test_empty __________________________________
+
+>   def test_empty(): assert cart_subtotal([]) == 0
+                             ^^^^^^^^^^^^^^^^^
+
+test_main.py:6: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lines = []
+
+    def cart_subtotal(lines: list[tuple[float, int]]) -> float:
+>       raise NotImplementedError
+E       NotImplementedError
+
+main.py:5: NotImplementedError
+___________________________________ test_one ___________________________________
+
+>   def test_one(): assert cart_subtotal([(5, 2)]) == 10
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+
+test_main.py:7: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lines = [(5, 2)]
+
+    def cart_subtotal(lines: list[tuple[float, int]]) -> float:
+>       raise NotImplementedError
+E       NotImplementedError
+
+main.py:5: NotImplementedError
+________________________________ test_multiple _________________________________
+
+>   def test_multiple(): assert cart_subtotal([(5, 2), (3, 4)]) == 22
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+test_main.py:8: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+lines = [(5, 2), (3, 4)]
+
+    def cart_subtotal(lines: list[tuple[float, int]]) -> float:
+>       raise NotImplementedError
+E       NotImplementedError
+
+main.py:5: NotImplementedError
+________________________________ test_zero_vat _________________________________
+
+>   def test_zero_vat(): assert with_vat(100, 0) == 100
+                                ^^^^^^^^^^^^^^^^
+
+test_main.py:9: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+subtotal = 100, vat_percent = 0
+
+    def with_vat(subtotal: float, vat_percent: float = 20.0) -> float:
+>       raise NotImplementedError
+E       NotImplementedError
+
+main.py:8: NotImplementedError
+_______________________________ test_default_vat _______________________________
+
+>   def test_default_vat(): assert with_vat(100) == pytest.approx(120)
+                                   ^^^^^^^^^^^^^
+
+test_main.py:10: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+subtotal = 100, vat_percent = 20.0
+
+    def with_vat(subtotal: float, vat_percent: float = 20.0) -> float:
+>       raise NotImplementedError
+E       NotImplementedError
+
+main.py:8: NotImplementedError
+=========================== short test summary info ============================
+FAILED test_main.py::test_line - NotImplementedError
+FAILED test_main.py::test_zero_qty - NotImplementedError
+FAILED test_main.py::test_empty - NotImplementedError
+FAILED test_main.py::test_one - NotImplementedError
+FAILED test_main.py::test_multiple - NotImplementedError
+FAILED test_main.py::test_zero_vat - NotImplementedError
+FAILED test_main.py::test_default_vat - NotImplementedError
+7 failed in 0.11s
